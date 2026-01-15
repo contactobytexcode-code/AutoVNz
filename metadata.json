@@ -1,0 +1,7 @@
+{
+  "name": "Autovzla - Portal de Transparencia Automotriz",
+  "description": "Una plataforma integral para la compra, venta e inspección técnica de vehículos en Venezuela, enfocada en la honestidad mecánica y la transparencia total.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
